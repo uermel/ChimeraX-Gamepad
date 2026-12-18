@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/uermel/ChimeraX-Gamepad/compare/chimerax-gamepad-v0.4.0...chimerax-gamepad-v0.4.1) (2026-12-18)
+
+
+### 🧹 Miscellaneous Chores
+
+* drop unused setuptools_scm build requirement ([#11](https://github.com/uermel/ChimeraX-Gamepad/issues/11)) ([8d3011b](https://github.com/uermel/ChimeraX-Gamepad/commit/8d3011bb94d857d7bb306bcbe3b38e019205efb3))
+
 ## [0.4.0](https://github.com/uermel/ChimeraX-Gamepad/compare/chimerax-gamepad-v0.3.0...chimerax-gamepad-v0.4.0) (2026-07-17)
 
 
